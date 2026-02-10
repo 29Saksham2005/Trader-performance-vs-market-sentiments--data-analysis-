@@ -81,4 +81,4 @@ Outputs are intended to support **risk management**, **strategy design**, and **
   - In **Fear** regimes, encourage higher activity only from **frequent, experienced traders**; avoid nudging inactive/new traders to scale up just because volatility is high.  
   - In **Greed** regimes, steer behavior toward **higher‑conviction, lower‑frequency** setups instead of chasing volume.
 
-All analysis is done on **anonymized, aggregated data**, and all insights are at the **system level**, not for individual evaluation.
+All analysis is done on ** aggregated data**, and all insights are at the **system level**, not for individual evaluation.
