@@ -23,7 +23,7 @@ Outputs are intended to support **risk management**, **strategy design**, and **
   - Frequent vs. infrequent traders  
   - Consistent vs. inconsistent performers
 
-### Data used (all aggregated & anonymized)
+### Data used (all aggregated)
 
 - **Account‑day dataset** (one row per account per trading day):  
   - Daily PnL  
